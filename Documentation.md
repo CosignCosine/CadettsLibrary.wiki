@@ -1,6 +1,6 @@
 * `glow(id, color)`
-+ `id`
+    + `id`
 The id of the text that you want to glow.
 
-+ `color`
+    + `color`
 The color of the glow.
